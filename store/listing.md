@@ -1,14 +1,15 @@
 # Chrome Web Store listing
 
+**Name:** Tabsemble: group tabs by site
 **Category:** Tools
 **Language:** English
-**Homepage:** https://github.com/berkaygiris/tabalanche
-**Support:** https://github.com/berkaygiris/tabalanche/issues
-**Privacy policy:** https://github.com/berkaygiris/tabalanche/blob/main/PRIVACY.md
+**Homepage:** https://github.com/berkaygiris/tabsemble
+**Support:** https://github.com/berkaygiris/tabsemble/issues
+**Privacy policy:** https://github.com/berkaygiris/tabsemble/blob/main/PRIVACY.md
 
 ## Description
 
-Too many open tabs? Tabalanche puts tabs from the same site into a tab group.
+Too many open tabs? Tabsemble puts tabs from the same site into a tab group.
 
 It is minimal on purpose. It solves the grouping problem only. Other extensions have many more features; this one stays small.
 

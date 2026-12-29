@@ -2,8 +2,8 @@
   color-scheme: light dark;
   --muted: light-dark(#5f6368, #9aa0a6);
   --line: light-dark(#dadce0, #44474a);
-  --accent: light-dark(#0b57d0, #a8c7fa);
-  --on-accent: light-dark(#fff, #062e6f);
+  --accent: light-dark(#6433e0, #c9b8ff);
+  --on-accent: light-dark(#fff, #2a1170);
 }
 * { box-sizing: border-box; }
 body { width: 320px; margin: 0; padding: 14px; font: 13px/1.4 system-ui, sans-serif; }
