@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tabalanche</title>
+<link rel="stylesheet" href="popup.css">
+<script type="module" src="popup.js"></script>
+</head>
+<body>
+<label class="row">
+  <span><strong>Automatic grouping</strong><small>Groups tabs as you open them</small></span>
+  <input type="checkbox" role="switch" id="auto">
+</label>
+
+<div class="buttons">
+  <button id="group" class="primary">Group tabs now</button>
+  <button id="ungroup" title="Removes every tab group, including ones you made yourself, and turns automatic grouping off">Ungroup everything</button>
+</div>
+<p id="status" role="status"></p>
+
+<fieldset id="mode">
+  <legend>Group by</legend>
+  <label><input type="radio" name="mode" value="host">
+    <span>Host<small>mail.example.com and docs.example.com get separate groups</small></span></label>
+  <label><input type="radio" name="mode" value="domain">
+    <span>Domain<small>mail.example.com and docs.example.com share a group</small></span></label>
+</fieldset>
+
+<section>
+  <h2>Exceptions</h2>
+  <ul id="exceptions"></ul>
+  <form id="add">
+    <input id="domain" aria-label="Domain" placeholder="example.com" autocomplete="off" spellcheck="false">
+    <button>Add</button>
+  </form>
+</section>
+</body>
+</html>
