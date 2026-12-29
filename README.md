@@ -31,4 +31,11 @@ Tabsemble solves one problem: grouping tabs. Other extensions have many more fea
 
 ## Install
 
-Download the zip from the [latest release](https://github.com/berkaygiris/tabsemble/releases/latest) and unzip it. Then open `chrome://extensions`, turn on **Developer mode**, choose **Load unpacked** and select the folder.
+> [!NOTE]
+> Tabsemble is in review at the Chrome Web Store. Until it's approved, the only way to install it is to load it by hand.
+
+1. Download the zip from the [latest release](https://github.com/berkaygiris/tabsemble/releases/latest) and unzip it.
+2. Open `chrome://extensions` and turn on **Developer mode**.
+3. Choose **Load unpacked** and select the unzipped folder.
+
+Keep the folder, because Chrome runs the extension from it. To update, replace its files with the ones from a newer release and press the reload button on the extension's card.
