@@ -1,0 +1,22 @@
+name: Release
+
+# Publishes a release when the version in manifest.json has no release yet.
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency: release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - run: bash .github/release.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
