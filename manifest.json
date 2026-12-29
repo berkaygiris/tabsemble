@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Tabalanche",
+  "version": "1.1.0",
+  "description": "Automatically groups tabs by full hostname, so each subdomain gets its own group. Fully local.",
+  "minimum_chrome_version": "116",
+  "permissions": ["tabs", "tabGroups", "storage", "contextMenus"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Group all tabs by hostname" }
+}
