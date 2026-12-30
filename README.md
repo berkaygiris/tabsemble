@@ -6,6 +6,7 @@
 
 Tabs, assemble! Groups your open tabs by site.
 
+[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/paehjndgpfiacbpgldfcmmlhagpmanoj?label=chrome%20web%20store&color=6d3be8)](https://chromewebstore.google.com/detail/paehjndgpfiacbpgldfcmmlhagpmanoj)
 [![Latest release](https://img.shields.io/github/v/release/berkaygiris/tabsemble?color=6d3be8)](https://github.com/berkaygiris/tabsemble/releases/latest)
 ![Manifest V3](https://img.shields.io/badge/manifest-v3-6d3be8)
 ![Chrome 123+](https://img.shields.io/badge/chrome-123%2B-6d3be8)
@@ -31,8 +32,9 @@ Tabsemble solves one problem: grouping tabs. Other extensions have many more fea
 
 ## Install
 
-> [!NOTE]
-> Tabsemble is in review at the Chrome Web Store. Until it's approved, the only way to install it is to load it by hand.
+**[Get Tabsemble from the Chrome Web Store](https://chromewebstore.google.com/detail/paehjndgpfiacbpgldfcmmlhagpmanoj)**. Chrome keeps it up to date.
+
+### Or load it by hand
 
 1. Download the zip from the [latest release](https://github.com/berkaygiris/tabsemble/releases/latest) and unzip it.
 2. Open `chrome://extensions` and turn on **Developer mode**.
